@@ -1,41 +1,32 @@
-# Howdy World! 👾 I'm Kuro
+<p><img src="https://api.iconify.design/mdi/folder-outline.svg?color=%23c4b5fd&height=20" height="20" align="absmiddle" alt=""> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&color=C4B5FD&vCenter=true&repeat=false&width=17&height=28&lines=~" height="28" align="absmiddle" alt="~"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&color=8A85DC&vCenter=true&repeat=false&width=71&height=28&lines=kuro%20%E2%9D%AF" height="28" align="absmiddle" alt="kuro ❯"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=40&color=8CD9D6&vCenter=true&repeat=false&width=103&height=28&lines=fastfetch" height="28" align="absmiddle" alt="fastfetch"></p>
 
-**Trilingual Software Engineer** | **70's-90's Music Fan**
+```yaml
+name:      Kuro
+role:      Software Engineer
+languages: [English, Español, 日本語]
+os:        Arch Linux, riced by hand
+music:     70's – 90's
+```
 
-> English | Español | 日本語
+<p><img src="https://api.iconify.design/mdi/folder-outline.svg?color=%23c4b5fd&height=20" height="20" align="absmiddle" alt=""> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&color=C4B5FD&vCenter=true&repeat=false&width=60&height=28&lines=~%2Fdev" height="28" align="absmiddle" alt="~/dev"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&color=8A85DC&vCenter=true&repeat=false&width=71&height=28&lines=kuro%20%E2%9D%AF" height="28" align="absmiddle" alt="kuro ❯"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=40&color=8CD9D6&vCenter=true&repeat=false&width=49&height=28&lines=tree" height="28" align="absmiddle" alt="tree"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=40&color=C4B5FD&vCenter=true&repeat=false&width=60&height=28&lines=stack" height="28" align="absmiddle" alt="stack"></p>
+
+```text
+stack
+├── languages    Java · C# · Python · TypeScript · JavaScript · Go · Rust
+├── backend      Spring Boot
+├── frontend     Angular · React · Astro
+├── desktop      WinUI 3 · QML
+└── tools        Git · Linux
+```
+
+<p><img src="https://api.iconify.design/mdi/folder-outline.svg?color=%23c4b5fd&height=20" height="20" align="absmiddle" alt=""> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&color=C4B5FD&vCenter=true&repeat=false&width=60&height=28&lines=~%2Fdev" height="28" align="absmiddle" alt="~/dev"> <img src="https://api.iconify.design/octicon/git-branch-16.svg?color=%235fd0c6&height=20" height="20" align="absmiddle" alt=""> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&color=5FD0C6&vCenter=true&repeat=false&width=49&height=28&lines=main" height="28" align="absmiddle" alt="main"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&color=8A85DC&vCenter=true&repeat=false&width=71&height=28&lines=kuro%20%E2%9D%AF" height="28" align="absmiddle" alt="kuro ❯"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=40&color=8CD9D6&vCenter=true&repeat=false&width=38&height=28&lines=git" height="28" align="absmiddle" alt="git"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=40&color=C4B5FD&vCenter=true&repeat=false&width=125&height=28&lines=log%20--graph" height="28" align="absmiddle" alt="log --graph"></p>
+
+<img src="https://github-readme-activity-graph-brown-beta.vercel.app/graph?username=kurojs&bg_color=transparent&color=c4b5fd&line=34d399&point=34d399&area=true&area_color=1db954&hide_border=true" width="100%" alt="GitHub activity graph">
 
 ---
-
-## Tech Stack
-
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 5px;">
-  <img src="https://img.shields.io/badge/Java-262A33?style=for-the-badge&logo=openjdk&logoColor=A6ACB9" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-262A33?style=for-the-badge&logo=python&logoColor=A6ACB9" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-262A33?style=for-the-badge&logo=javascript&logoColor=A6ACB9" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-262A33?style=for-the-badge&logo=typescript&logoColor=A6ACB9" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Go-262A33?style=for-the-badge&logo=go&logoColor=A6ACB9" alt="Go" />
-  <img src="https://img.shields.io/badge/Rust-262A33?style=for-the-badge&logo=rust&logoColor=A6ACB9" alt="Rust" />
-  <img src="https://img.shields.io/badge/QML-262A33?style=for-the-badge&logo=qt&logoColor=A6ACB9" alt="QML" />
-  <img src="https://img.shields.io/badge/Angular-262A33?style=for-the-badge&logo=angular&logoColor=A6ACB9" alt="Angular" />
-  <img src="https://img.shields.io/badge/React-262A33?style=for-the-badge&logo=react&logoColor=A6ACB9" alt="React" />
-  <img src="https://img.shields.io/badge/Astro-262A33?style=for-the-badge&logo=astro&logoColor=A6ACB9" alt="Astro" />
-  <img src="https://img.shields.io/badge/Spring_Boot-262A33?style=for-the-badge&logo=springboot&logoColor=A6ACB9" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Arch_Linux-262A33?style=for-the-badge&logo=archlinux&logoColor=A6ACB9" alt="Arch Linux" />
-</div>
-
----
-
-## 🍫 GitHub Activity Graph
 
 <div align="center">
 
-![GitHub Activity Graph](https://github-readme-activity-graph-brown-beta.vercel.app/graph?username=kurojs&bg_color=transparent&color=9370db&line=1DB954&point=1DB954&area=true&hide_border=true)
-
-</div>
-
----
-<div align="center">
-
-**_Determination!_** <sub><img src="https://kuuro.me/assets/images/profile/favicon.webp" width="20" height="20" alt="heart" /></sub>
+<code>❯ echo "Determination!"</code> <img src="https://kuuro.me/assets/images/profile/favicon.webp" width="16" height="16" alt="heart">
 
 </div>
